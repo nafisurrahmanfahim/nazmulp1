@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Agency | Digital Product Design Agency</title>
+    <meta name="description" content="Modern Digital Product Design Agency providing UI/UX, Web Development, and Marketing services.">
+    <!-- Performance Optimization: Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Google Fonts with display=swap for better performance -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+    
+    <!-- Font Awesome for Icons - Load asynchronously -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="./assets/logo.png" alt="Creative Logo" class="logo-img">
+                <span>Creative</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Service</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="#contact" class="btn btn-primary">Contact Us</a>
+                <button class="mobile-menu-btn" aria-label="Open Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content reveal-fade-up">
+                    <h1 class="hero-title">We Are Digital Product Design Agency</h1>
+                    <p class="hero-description">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+                    <a href="#services" class="btn btn-white">Get Started</a>
+                </div>
+                <div class="hero-image reveal-fade-up" style="transition-delay: 0.2s;">
+                    <img src="./assets/banImg.png" alt="Digital Agency Illustration">
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal-fade-up">
+                    <h2 class="section-title">Our Services</h2>
+                    <p class="section-subtitle">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                </div>
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card reveal-fade-up">
+                        <div class="service-icon">
+                            <i class="fas fa-th-large"></i>
+                        </div>
+                        <h3 class="service-name">UI/UX Design</h3>
+                        <p class="service-text">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="service-card active reveal-fade-up" style="transition-delay: 0.1s;">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="service-name">Web Development</h3>
+                        <p class="service-text">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="service-card reveal-fade-up" style="transition-delay: 0.2s;">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="service-name">Digital Marketing</h3>
+                        <p class="service-text">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="service-card reveal-fade-up">
+                        <div class="service-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="service-name">Graphic Design</h3>
+                        <p class="service-text">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                    </div>
+                    <!-- Service 5 -->
+                    <div class="service-card reveal-fade-up" style="transition-delay: 0.1s;">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3 class="service-name">Web Design</h3>
+                        <p class="service-text">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                    </div>
+                    <!-- Service 6 -->
+                    <div class="service-card reveal-fade-up" style="transition-delay: 0.2s;">
+                        <div class="service-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3 class="service-name">Motion Design</h3>
+                        <p class="service-text">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal-fade-up">
+                    <h2 class="section-title">Our Work Portfolio</h2>
+                    <p class="section-subtitle">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                </div>
+                
+                <div class="portfolio-filters reveal-fade-up">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile App</button>
+                    <button class="filter-btn" data-filter="web-dev">Web Development</button>
+                    <button class="filter-btn" data-filter="web-design">Web Design</button>
+                </div>
+
+                <div class="portfolio-grid reveal-fade-up">
+                    <!-- Portfolio Item 1 -->
+                    <div class="portfolio-item" data-category="graphic">
+                        <img src="./assets/portfolio1.jpg" alt="Portfolio 1" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>Graphic Design</h4>
+                                <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Portfolio Item 2 -->
+                    <div class="portfolio-item" data-category="mobile">
+                        <img src="./assets/portfolio2.jpg" alt="Portfolio 2" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>Mobile App</h4>
+                                <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Portfolio Item 3 -->
+                    <div class="portfolio-item" data-category="web-dev">
+                        <img src="./assets/portfolio3.png" alt="Portfolio 3" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>Web Development</h4>
+                                <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Portfolio Item 4 -->
+                    <div class="portfolio-item" data-category="web-design">
+                        <img src="./assets/portfolio4.png" alt="Portfolio 4" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>Web Design</h4>
+                                <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- More items... -->
+                    <div class="portfolio-item" data-category="graphic">
+                        <img src="./assets/portfolio6.png" alt="Portfolio 5" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>Graphic Design</h4>
+                                <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="mobile">
+                        <img src="./assets/portfolio7.png" alt="Portfolio 6" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>Mobile App</h4>
+                                <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="web-dev">
+                        <img src="./assets/Portfolio 8.png" alt="Portfolio 7">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>Web Development</h4>
+                                <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="web-design">
+                        <img src="./assets/portfolio3.png" alt="Portfolio 8">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>Web Design</h4>
+                                <a href="#" class="view-details">View Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="team" class="team section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal-fade-up">
+                    <h2 class="section-title">Our Expert Team Member</h2>
+                    <p class="section-subtitle">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                </div>
+                <div class="team-grid">
+                    <!-- Team Member 1 -->
+                    <div class="team-card reveal-fade-up">
+                        <div class="team-img">
+                            <img src="./assets/m1.png" alt="Team Member 1">
+                            <div class="team-overlay">
+                                <div class="team-info">
+                                    <h4>Mahid Ahmed</h4>
+                                    <span>UI Designer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Team Member 2 -->
+                    <div class="team-card reveal-fade-up" style="transition-delay: 0.1s;">
+                        <div class="team-img">
+                            <img src="./assets/m2.png" alt="Team Member 2">
+                            <div class="team-overlay">
+                                <div class="team-info">
+                                    <h4>Hasan Imam</h4>
+                                    <span>UI Designer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Team Member 3 -->
+                    <div class="team-card reveal-fade-up" style="transition-delay: 0.2s;">
+                        <div class="team-img">
+                            <img src="./assets/m3.png" alt="Team Member 3">
+                            <div class="team-overlay">
+                                <div class="team-info">
+                                    <h4>Kazi Alia</h4>
+                                    <span>Digital Marketer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal-fade-up">
+                    <h2 class="section-title">We Care About Our Customer Experience Too</h2>
+                    <p class="section-subtitle">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                </div>
+                <div class="testimonial-slider reveal-fade-up">
+                    <div class="testimonial-track">
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-user">
+                                <img src="./assets/sImg.png" alt="User 1">
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <p class="testimonial-text">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                            <div class="testimonial-author">
+                                <h4>Mahid Ahmed</h4>
+                                <span>UI Designer</span>
+                            </div>
+                            <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+                        </div>
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-user">
+                                <img src="./assets/sImg.png" alt="User 2">
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <p class="testimonial-text">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                            <div class="testimonial-author">
+                                <h4>Mahid Ahmed</h4>
+                                <span>UI Designer</span>
+                            </div>
+                            <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+                        </div>
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-user">
+                                <img src="./assets/sImg.png" alt="User 3">
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <p class="testimonial-text">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                            <div class="testimonial-author">
+                                <h4>Mahid Ahmed</h4>
+                                <span>UI Designer</span>
+                            </div>
+                            <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="blog section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal-fade-up">
+                    <h2 class="section-title">Our Latest News</h2>
+                    <p class="section-subtitle">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                </div>
+                <div class="blog-grid">
+                    <!-- Blog Post 1 -->
+                    <article class="blog-card reveal-fade-up">
+                        <div class="blog-img">
+                            <img src="./assets/news1.jpg" alt="Blog 1">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-user"></i> Admin</span>
+                                <span><i class="far fa-calendar"></i> 07/10/2021</span>
+                            </div>
+                            <h3 class="blog-title">Business Plans That Fit Your Best Blog</h3>
+                            <p class="blog-excerpt">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                            <a href="#" class="read-more">Learn More</a>
+                        </div>
+                    </article>
+                    <!-- Blog Post 2 -->
+                    <article class="blog-card reveal-fade-up" style="transition-delay: 0.1s;">
+                        <div class="blog-img">
+                            <img src="./assets/news2.png" alt="Blog 2">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-user"></i> Admin</span>
+                                <span><i class="far fa-calendar"></i> 07/10/2021</span>
+                            </div>
+                            <h3 class="blog-title">Business Plans That Fit Your Best Blog</h3>
+                            <p class="blog-excerpt">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                            <a href="#" class="read-more">Learn More</a>
+                        </div>
+                    </article>
+                    <!-- Blog Post 3 -->
+                    <article class="blog-card reveal-fade-up" style="transition-delay: 0.2s;">
+                        <div class="blog-img">
+                            <img src="./assets/news3.png" alt="Blog 3">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-user"></i> Admin</span>
+                                <span><i class="far fa-calendar"></i> 07/10/2021</span>
+                            </div>
+                            <h3 class="blog-title">Business Plans That Fit Your Best Blog</h3>
+                            <p class="blog-excerpt">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                            <a href="#" class="read-more">Learn More</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col about">
+                    <a href="#" class="logo">
+                        <img src="./assets/logo.png" alt="Creative Logo">
+                        <span>Creative</span>
+                    </a>
+                    <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Work</a></li>
+                        <li><a href="#">Latest News</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#">Prototype</a></li>
+                        <li><a href="#">Plans & Pricing</a></li>
+                        <li><a href="#">Customers</a></li>
+                        <li><a href="#">Integrations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Desk</a></li>
+                        <li><a href="#">Sales</a></li>
+                        <li><a href="#">Become a Partner</a></li>
+                        <li><a href="#">Developers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>756 Broadway, NYC</p>
+                    <p>+880 1727256361</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts - Defer for non-blocking loading -->
+    <script src="js/main.js" defer></script>
+</body>
+</html>
